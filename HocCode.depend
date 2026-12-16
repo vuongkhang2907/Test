@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1797300730 source:c:\hoccode\main.cpp
+	<iostream>
+	<cmath>
+	<iomanip>
+
