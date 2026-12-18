@@ -1,7 +1,13 @@
+
 #include <iostream>
+#include <iomanip>
 using namespace std;
 int main()
 {
-    cout<< "Hello";
+    // added comments
+    int x;
+    cin>>x;
+    if (x%2==0) cout<<1;
+    else cout<<0;
     return 0;
 }
