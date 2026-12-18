@@ -5,6 +5,7 @@ using namespace std;
 int main()
 {
     // added comments
+    // add comments 1
     int x;
     cin>>x;
     if (x%2==0) cout<<1;
