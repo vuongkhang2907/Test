@@ -6,6 +6,8 @@ int main()
 {
     // added comments
     // add comments 1
+    // add more
+
     int x;
     cin>>x;
     if (x%2==0) cout<<1;
